@@ -1,0 +1,13 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+frontend/dist/
+storage/uploads/*
+storage/chroma_db/*
+storage/*.db*
+!storage/uploads/.gitkeep
+!storage/chroma_db/.gitkeep

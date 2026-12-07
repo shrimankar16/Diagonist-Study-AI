@@ -1,0 +1,28 @@
+Physics Study Notes
+
+Unit 1: Thermodynamics
+
+First Law of Thermodynamics
+The first law of thermodynamics states that energy cannot be created or destroyed, only converted from one form to another. The heat added to a system equals the change in its internal energy plus the work done by the system. In an adiabatic process no heat is exchanged with the surroundings, so any work done by the gas comes directly from a decrease in its internal energy. In an isothermal process the temperature stays constant, so the internal energy of an ideal gas does not change.
+
+Second Law and Entropy
+Entropy is a measure of the disorder of a system. The second law of thermodynamics states that the total entropy of an isolated system never decreases over time. Heat flows naturally from a hot body to a cold body, and never the other way without external work. Real processes are irreversible and always increase the entropy of the universe.
+
+Heat Engines
+A heat engine converts heat into useful work by taking heat from a hot reservoir and rejecting part of it to a cold reservoir. The efficiency of a heat engine is the work output divided by the heat input. The Carnot engine is an ideal reversible engine and gives the maximum possible efficiency between two temperatures. Carnot efficiency equals one minus the ratio of the cold temperature to the hot temperature, measured in kelvin.
+
+Unit 2: Kinematics
+
+Projectile Motion
+A projectile moves under gravity alone after it is launched. Its horizontal velocity stays constant because no horizontal force acts on it, while its vertical velocity changes at the rate of gravitational acceleration, about 9.8 metres per second squared. The time of flight depends only on the vertical component of the launch velocity. The range of a projectile is greatest when it is launched at an angle of forty-five degrees on level ground.
+
+Newton's Laws of Motion
+Newton's first law says an object stays at rest or in uniform motion unless an unbalanced force acts on it. The second law states that the net force on an object equals its mass multiplied by its acceleration. The third law says that for every action there is an equal and opposite reaction. Friction is a force that opposes relative motion between two surfaces in contact.
+
+Unit 3: Optics
+
+Reflection and Refraction
+The law of reflection says the angle of incidence equals the angle of reflection. Refraction is the bending of light when it passes from one medium into another because its speed changes. Snell's law relates the angles of incidence and refraction to the refractive indices of the two media. Total internal reflection occurs when light travels from a denser to a rarer medium at an angle greater than the critical angle.
+
+Lenses
+A convex lens converges parallel rays of light to a focal point and can form real images. A concave lens diverges light rays and always forms virtual, upright and diminished images. The lens formula relates the object distance, image distance and focal length of a thin lens. Magnification is the ratio of image height to object height.

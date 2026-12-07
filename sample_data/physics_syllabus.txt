@@ -1,0 +1,14 @@
+Physics Syllabus - Semester 1
+
+Unit 1: Thermodynamics
+  - First Law of Thermodynamics
+  - Second Law and Entropy
+  - Heat Engines
+
+Unit 2: Kinematics
+  - Projectile Motion
+  - Newton's Laws of Motion
+
+Unit 3: Optics
+  - Reflection and Refraction
+  - Lenses

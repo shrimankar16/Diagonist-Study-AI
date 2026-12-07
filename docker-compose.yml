@@ -1,0 +1,17 @@
+# Run the whole app:   docker compose up --build   ->  http://localhost:8000
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env        # optional; copy .env.example to .env to set GEMINI_API_KEY
+        required: false
+    environment:
+      STORAGE_DIR: /data
+    volumes:
+      - study_data:/data   # keeps users, uploads, quiz history and the vector index
+    restart: unless-stopped
+
+volumes:
+  study_data:

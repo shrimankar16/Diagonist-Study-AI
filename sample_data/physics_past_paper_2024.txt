@@ -1,0 +1,13 @@
+Physics Final Examination 2024
+Answer all questions.
+
+1. State the first law of thermodynamics and explain an adiabatic process. [5 marks]
+2. What is entropy? State the second law of thermodynamics. [4 marks]
+3. Derive the efficiency of a Carnot heat engine. [6 marks]
+4. Explain why the horizontal velocity of a projectile stays constant. [4 marks]
+5. Calculate the range of a projectile launched at forty-five degrees. [5 marks]
+6. State Newton's second law of motion and explain friction. [4 marks]
+7. State Snell's law and explain refraction of light. [4 marks]
+8. Explain how a convex lens forms a real image. [5 marks]
+9. What is the efficiency of a heat engine? [3 marks]
+10. Explain the first law of thermodynamics for an isothermal process. [4 marks]
